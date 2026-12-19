@@ -55,11 +55,11 @@ Open http://localhost:4321/_emdash/admin and complete the setup wizard. EmDash r
 ## Deploying
 
 ```bash
-pnpm wrangler login
-pnpm deploy
+pnpm exec cf auth login
+pnpm run deploy
 ```
 
-The first deployment provisions the named D1 database and R2 bucket from `wrangler.jsonc`. See [Deploy to Cloudflare](https://docs.emdashcms.com/deployment/cloudflare/) for production setup, or use the deploy button above.
+The first deployment provisions the named D1 database and R2 bucket from `cloudflare.config.ts`. See [Deploy to Cloudflare](https://docs.emdashcms.com/deployment/cloudflare/) for production setup, or use the deploy button above.
 
 ## See Also
 
